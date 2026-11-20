@@ -341,6 +341,13 @@
                     android:nextFocusDown="@+id/grid" />
 
                 <TextView
+                    android:id="@+id/btnCameras"
+                    style="@style/TopButton"
+                    android:text="@string/cameras"
+                    android:drawableStart="@drawable/ic_camera_top"
+                    android:nextFocusDown="@+id/grid" />
+
+                <TextView
                     android:id="@+id/btnWifi"
                     style="@style/TopButton"
                     android:maxWidth="180dp"

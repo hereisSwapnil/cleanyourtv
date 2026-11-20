@@ -3,11 +3,12 @@
     "com.netflix.ninja",
     "com.google.android.youtube.tv",
     "com.amazon.amazonvideo.livingroom",
-    "com.disney.disneyplus"
+    "in.startv.hotstar",
+    "com.jio.media.jiotvplus",
+    "com.sonyliv"
   ],
   "dock_row": true,
-  "single_row": true,
-  "dock_band_all": true,
+  "single_row": false,
   "dock_glass": true,
   "dock_even_padding": true,
   "dock_title": true,
