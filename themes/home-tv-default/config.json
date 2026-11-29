@@ -1,11 +1,11 @@
 {
   "dock_apps": [
-    "com.netflix.ninja",
     "com.google.android.youtube.tv",
     "com.amazon.amazonvideo.livingroom",
+    "com.netflix.ninja",
     "in.startv.hotstar",
-    "com.jio.media.jiotvplus",
-    "com.sonyliv"
+    "com.jio.media.stb.ondemand",
+    "tv.airtel.xstream.tvapp"
   ],
   "dock_row": true,
   "single_row": false,
@@ -24,5 +24,10 @@
   "ambient_glow": true,
   "glow_snap": false,
   "background_color": "#05070C",
-  "sky_intensity": 40
+  "sky_intensity": 40,
+  "key_filter": true,
+  "restore_key_services": true,
+  "app_keys": [
+    "hold:189:app.hereisswapnil.cameratv"
+  ]
 }
