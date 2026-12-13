@@ -28,6 +28,9 @@
   "key_filter": true,
   "restore_key_services": true,
   "app_keys": [
-    "hold:189:app.hereisswapnil.cameratv"
+    "hold:189:app.hereisswapnil.cameratv",
+    "scan:440:com.netflix.ninja",
+    "hold:scan:440:site.flix.tv",
+    "scan:106:com.amazon.amazonvideo.livingroom"
   ]
 }
